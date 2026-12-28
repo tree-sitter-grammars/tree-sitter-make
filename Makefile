@@ -1,6 +1,7 @@
 LANGUAGE_NAME := tree-sitter-make
 HOMEPAGE_URL := https://github.com/tree-sitter-grammars/tree-sitter-make
 VERSION := 1.1.1
+DESCRIPTION := Makefile grammar for tree-sitter
 
 # repository
 SRC_DIR := src
